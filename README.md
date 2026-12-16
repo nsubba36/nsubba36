@@ -1,53 +1,65 @@
-# Hi, I'm Nishan 👋
+# Nishan Subba
 
-I'm a student at the University of Maryland, Baltimore County (UMBC).
+Baltimore, Maryland, United States
 
-I enjoy software and database development and like learning by building things myself. I primarily work with C#, .NET, SQL Server, Java, and Python. I'm also interested in data engineering, cloud computing, and Information Technology (IT).
+[LinkedIn](https://www.linkedin.com/in/nishansubba/) | [Portfolio](https://www.nishansubba.com)
 
-## 🚀 A Little About Me
+## About Me
 
-When I'm not working on something tech-related, I'm usually watching sci-fi movies or shows. I'm especially a fan of anything involving time travel, and *Doctor Who* is one of my favorite shows.
+My name is Nishan Subba. I completed my bachelor's degree in Information Systems at the University of Maryland, Baltimore County (UMBC) in May 2024 and expect to complete my master's degree in December 2026.
 
-I also enjoy hiking and traveling, especially visiting national parks and getting a chance to explore somewhere I haven't been before.
+I have experience in web application development, relational database development and management, SQL, and object-oriented programming. I am also currently learning more about desktop application development.
 
+Outside of work and school, I enjoy hiking, traveling, watching movies and anime, and visiting national parks.
 
-## 🛠️ Skills
+## Education
 
-**Languages**  
-C# • Java • Python • SQL • T-SQL • PL/SQL • JavaScript • HTML • CSS
+**University of Maryland, Baltimore County**
 
-**Frameworks & Libraries**  
-ASP.NET Core • .NET • Spring Boot • Entity Framework Core • MVC • Blazor • Pandas • Bootstrap
+Master of Science in Information Systems
+- Expected December 2026
+- GPA: 4.00/4.00
 
-**Databases & Data**  
-Microsoft SQL Server • Oracle Database • Azure SQL Database • Power BI • ETL • Data Warehousing • Dimensional Modeling
+Bachelor of Science in Information Systems
+- May 2024
+- GPA: 3.75/4.00
+- Magna Cum Laude, President's List, and Dean's List
 
-**Cloud & Tools**  
-Microsoft Azure • Git • GitHub • Docker • SSMS • Visual Studio • Rider • Jupyter Notebook
+## Work Experience
 
-## 📜 Certifications
+**Graduate Assistant | UMBC**  
+December 2025 – Present
 
-- Microsoft Certified: Azure Fundamentals (AZ-900)
-- HackerRank SQL and Python
+- Provide technical support across 12 edX courses and 4 MicroMasters programs.
+- Configure databases, troubleshoot SQL queries, and test programming examples.
+- Develop technical documentation and tutorials.
+- Work with faculty and other graduate assistants on machine learning research.
 
-## 🌱 Currently Learning
+**Backend Engineering Intern | Young Progressives Initiative**  
+October 2025 – March 2026
 
-I'm currently continuing to improve my skills in:
+- Worked with a development team to build a job board platform.
+- Contributed to relational database design and development using PostgreSQL.
+- Developed backend functionality and REST APIs using Java and Spring Boot.
 
-- C# and ASP.NET Core
-- SQL Server and T-SQL
-- Data engineering and analytics
-- Microsoft Azure
-- Software and database design
+## Skills
 
-## 🔎 Looking for Opportunities
+**Programming:** C#, Java, Python, SQL, JavaScript, HTML, CSS
 
-I'm currently looking for entry-level and new graduate opportunities in software development, database development, data engineering, and Information Technology.
+**Software Development:** .NET, ASP.NET Core, Blazor, Spring Boot, Entity Framework Core, REST APIs
 
-I'm looking for an opportunity where I can apply what I've learned, gain hands-on experience, contribute to real projects, and continue developing my technical skills.
+**Databases:** SQL Server, Oracle Database, PostgreSQL, Azure SQL Database
 
-## 📫 Let's Connect
+**Tools:** Git, GitHub, Docker, Visual Studio, SQL Server Management Studio, Power BI
 
-I'm always open to connecting with developers, IT professionals, recruiters, and others working in technology.
+**Professional Skills:** Communication, Teamwork, Problem-Solving, Technical Troubleshooting, Adaptability, Technical Documentation
 
-**LinkedIn:** [Connect with me]([YOUR-LINKEDIN-URL](https://www.linkedin.com/in/nishansubba/))
+## Certifications
+
+Microsoft Certified: Azure Fundamentals (AZ-900) – April 2026
+
+## Career Opportunities
+
+I am currently looking for an entry-level or junior position in software development, database development, information technology, or other related areas.
+
+I am open to full-time and part-time opportunities, including on-site, hybrid, and remote positions. I am primarily looking for opportunities in Maryland, Washington DC, Pennsylvania, and Virginia, but I am also open to relocation.
